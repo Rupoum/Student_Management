@@ -5,6 +5,7 @@ A comprehensive Java Swing application for managing student records with a moder
 ## 📋 Project Overview
 
 This Student Management System is a desktop application built using Java Swing that allows users to:
+
 - Add new student records
 - Update existing student information
 - Delete student records
@@ -15,21 +16,25 @@ This Student Management System is a desktop application built using Java Swing t
 ## ✨ Features
 
 1. **CRUD Operations**
+
    - Create: Add new students with name, email, course, and GPA
    - Read: View all students in a table format
    - Update: Edit existing student information
    - Delete: Remove student records with confirmation
 
 2. **Search Functionality**
+
    - Real-time search as you type
    - Search by student name (partial match supported)
 
 3. **Data Validation**
+
    - Email format validation
    - GPA range validation (0.0 - 10.0)
    - Required field checks
 
 4. **Statistics Dashboard**
+
    - Total student count
    - Average GPA calculation
    - Top performers tracking
@@ -84,42 +89,50 @@ java -cp src com.studentmanagement.StudentManagementGUI
 ## 📸 Features Demonstration
 
 ### Add Student
+
 1. Fill in the student details (Name, Email, Course, GPA)
 2. Click "Add" button
 3. Student will be added to the table
 
 ### Update Student
+
 1. Click on a student row in the table
 2. Modify the details in the input fields
 3. Click "Update" button
 
 ### Delete Student
+
 1. Select a student from the table
 2. Click "Delete" button
 3. Confirm the deletion
 
 ### Search Student
+
 1. Type student name in the "Quick Search" field
 2. Results update automatically as you type
 
 ## 🎯 Key Concepts Demonstrated
 
 1. **Object-Oriented Programming**
+
    - Encapsulation (Student class with private fields)
    - Data abstraction
    - Method overriding (toString method)
 
 2. **Java Collections**
+
    - ArrayList for dynamic data storage
    - Iterating through collections
    - Sorting and filtering
 
 3. **Event Handling**
+
    - ActionListener for button clicks
    - MouseListener for table selection
    - KeyListener for real-time search
 
 4. **GUI Development**
+
    - Layout managers (BorderLayout, BoxLayout, GridLayout)
    - JTable with DefaultTableModel
    - Custom styling and colors
@@ -147,14 +160,6 @@ java -cp src com.studentmanagement.StudentManagementGUI
 - Attendance tracking
 - Grade management
 - Report generation
-
-## 👨‍💻 Author
-
-Created for Cognizant Application Portfolio
-
-## 📝 License
-
-This project is created for educational and demonstration purposes.
 
 ---
 
